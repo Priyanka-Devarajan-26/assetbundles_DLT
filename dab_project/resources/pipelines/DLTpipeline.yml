@@ -1,0 +1,15 @@
+resources:
+  pipelines:
+    pipeline_dlt_practice:
+      name: DLT_Practice
+      libraries:
+        - glob:
+            include: ../../src/DeclarativePipelines/DLT_ROOT/transformations_SourceCode/**
+      schema: dlt_schema
+      continuous: false
+      development: false
+      photon: true
+      channel: CURRENT
+      catalog: ${var.catalog_name}
+      serverless: true
+      root_path: ../../src/DeclarativePipelines/DLT_ROOT
